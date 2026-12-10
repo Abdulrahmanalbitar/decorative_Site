@@ -24,7 +24,7 @@
 
   function hero(first) {
     const L = T[lang], st = $('stage'), pal = mode === 'dark' ? 'hotel' : 'classic';
-    S.build($('heroR'), 'render', pal);
+    S.build($('heroR'), 'render', pal, { photo: mode === 'dark' ? 'hotel' : 'hero', big: true });
     S.build($('heroI'), 'ink', pal, { labels: L.scene });
     $('heroCap').textContent = mode === 'dark' ? L.heroCapDark : L.heroCapLight;
     if (first) {

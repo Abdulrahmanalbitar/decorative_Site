@@ -26,6 +26,9 @@
     return e;
   }
 
+  // realistic concept renders (AI-generated, shown with the illustrative badge)
+  const PHOTOS = { hero: 'hero', najdi: 'najdi', classic: 'classic', minimal: 'minimal', hotel: 'hotel' };
+
   function build(svg, mode, palKey, opts) {
     opts = opts || {};
     const P = PALETTES[palKey] || PALETTES.najdi;
@@ -34,6 +37,12 @@
     svg.setAttribute('viewBox', `0 0 ${VB.w} ${VB.h}`);
     svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
     while (svg.firstChild) svg.removeChild(svg.firstChild);
+    const ph = !ink && PHOTOS[opts.photo || palKey];
+    if (ph) {
+      const big = svg.getBoundingClientRect().width > 700 || opts.big;
+      el('image', { href: 'assets/img/' + ph + '-' + (big ? 2000 : 1000) + '.jpg', x: 0, y: 0, width: VB.w, height: VB.h, preserveAspectRatio: 'xMidYMid slice', class: 'photo' }, svg);
+      return [];
+    }
     const defs = el('defs', {}, svg);
     const g = el('g', { class: ink ? 'ink' : 'render' }, svg);
     const lines = [];
