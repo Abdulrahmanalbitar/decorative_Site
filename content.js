@@ -13,7 +13,7 @@ window.DECO_ICONS = {
 };
 window.DECO_SVC = [
   { k: 'design', mode: 'ink', pal: 'najdi' },
-  { k: 'build', mode: 'render', pal: 'minimal' },
+  { k: 'build', mode: 'render', pal: 'minimal', photo: 'raw' },
   { k: 'supervise', mode: 'ink', pal: 'classic' },
   { k: 'manage', mode: 'render', pal: 'classic' },
   { k: 'light', mode: 'render', pal: 'hotel' },

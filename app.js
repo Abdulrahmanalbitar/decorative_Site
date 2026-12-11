@@ -43,7 +43,7 @@
       '<div><div class="kicker" style="margin-bottom:10px">' + L.svcDel + '</div><ul class="del">' + d[3].map(x => '<li>' + x + '</li>').join('') + '</ul></div>' +
       '<div class="row"><a class="btn primary" target="_blank" rel="noopener" href="' + wa(L.msgs.service + d[0]) + '">' + L.svcAsk + '</a></div>';
     box.classList.remove('fade'); void box.offsetWidth; box.classList.add('fade');
-    S.build($('svcPic'), s.mode, s.pal, { labels: L.scene });
+    S.build($('svcPic'), s.mode, s.pal, { labels: L.scene, photo: s.photo });
   }
 
   function render() {

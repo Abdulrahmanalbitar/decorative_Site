@@ -27,7 +27,7 @@
   }
 
   // realistic concept renders (AI-generated, shown with the illustrative badge)
-  const PHOTOS = { hero: 'hero', najdi: 'najdi', classic: 'classic', minimal: 'minimal', hotel: 'hotel' };
+  const PHOTOS = { hero: 'hero', najdi: 'najdi', classic: 'classic', minimal: 'minimal', hotel: 'hotel', raw: 'raw' };
 
   function build(svg, mode, palKey, opts) {
     opts = opts || {};
