@@ -37,6 +37,10 @@
     svg.setAttribute('viewBox', `0 0 ${VB.w} ${VB.h}`);
     svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
     while (svg.firstChild) svg.removeChild(svg.firstChild);
+    if (ink && opts.inkImg) {
+      el('image', { href: 'assets/img/' + opts.inkImg, x: 0, y: 0, width: VB.w, height: VB.h, preserveAspectRatio: 'xMidYMid slice', class: 'photo' }, svg);
+      return [];
+    }
     const ph = !ink && PHOTOS[opts.photo || palKey];
     if (ph) {
       const big = svg.getBoundingClientRect().width > 700 || opts.big;

@@ -67,7 +67,7 @@
     $('typeChips').innerHTML = L.types.map((t, i) => '<label><input type="radio" name="ptype" value="' + t + '"' + (i === 0 ? ' checked' : '') + '><span>' + t + '</span></label>').join('');
     $('fScope').innerHTML = L.scopes.map((s, i) => '<option' + (i === 1 ? ' selected' : '') + '>' + s + '</option>').join('');
     $('fHint').textContent = L.fHint; $('sendLink').classList.remove('on');
-    S.build($('baI'), 'ink', 'najdi', { labels: L.scene });
+    S.build($('baI'), 'ink', 'najdi', { labels: L.scene, inkImg: 'najdi-ink.png' });
     S.build($('abInk'), 'ink', 'minimal', { labels: L.scene });
     setMode(mode);
   }
@@ -80,7 +80,7 @@
   });
 
   // static scenes
-  S.build($('baR'), 'render', 'najdi');
+  S.build($('baR'), 'render', 'najdi', { big: true });
   S.build($('abBig'), 'render', 'minimal');
 
   // before/after
