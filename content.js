@@ -29,7 +29,7 @@ ar: {
  heroCapLight: 'تصوّر توضيحي · مجلس معاصر', heroCapDark: 'تصوّر توضيحي · صالة استقبال بإضاءة مسائية',
  ticker: ['تصميم داخلي', 'تشطيبات فاخرة', 'إشراف هندسي', 'إدارة مشاريع', 'جبس وإضاءة مخفية', 'رخام وحجر طبيعي', 'نجارة مخصصة', 'تأثيث وإكسسوارات', 'واجهات'],
  aboutEyebrow: 'من نحن',
- aboutH: 'شركة سعودية تؤمن أن ما يُرسم على الورق <span class="accent">يُبنى كما هو.</span>',
+ aboutH: 'شركة استثمارية سعودية تؤمن أن ما يُرسم على الورق <span class="accent">يُبنى كما هو.</span>',
  story: [
   'ديكوريتيف شركة تصميم داخلي وتشطيبات مقرها الرياض. بدأنا من ملاحظة بسيطة: أكثر ما يُتعب صاحب المشروع هو المسافة بين التصميم الذي أحبه، والمكان الذي استلمه.',
   'لذلك جمعنا التصميم والتنفيذ والإشراف في فريق واحد. المصمم الذي رسم مساحتك يبقى معها في الموقع، والمهندس يطابق كل بند مع المخطط، وأنت ترى كل مرحلة من تطبيقك قبل أن تدفع قيمتها.',
@@ -102,7 +102,7 @@ en: {
  heroCapLight: 'Illustrative render · contemporary majlis', heroCapDark: 'Illustrative render · lounge in evening light',
  ticker: ['Interior design', 'Luxury finishes', 'Site supervision', 'Project management', 'Gypsum & cove lighting', 'Marble & natural stone', 'Bespoke joinery', 'Furniture & styling', 'Facades'],
  aboutEyebrow: 'About us',
- aboutH: 'A Saudi company that believes what is drawn on paper <span class="accent">should be built exactly so.</span>',
+ aboutH: 'A Saudi investment company that believes what is drawn on paper <span class="accent">should be built exactly so.</span>',
  story: [
   'Decorative is an interior design and fit-out company based in Riyadh. We started from a simple observation: what wears clients out most is the gap between the design they loved and the space they received.',
   'So we brought design, construction and supervision into one team. The designer who drew your space stays with it on site, the engineer checks every item against the drawings, and you see each stage in your app before you pay for it.',
